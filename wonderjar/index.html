@@ -30,7 +30,15 @@
       "@id": "https://goodwonderworks.com/wonderjar/#website",
       "url": "https://goodwonderworks.com/wonderjar/",
       "name": "WonderJar",
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "publisher": {"@id": "https://goodwonderworks.com/#organization"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://goodwonderworks.com/#organization",
+      "name": "Good Wonder Works",
+      "url": "https://goodwonderworks.com/",
+      "logo": "https://goodwonderworks.com/assets/img/gww-mark-512.png"
     },
     {
       "@type": ["VideoGame", "MobileApplication"],
@@ -51,6 +59,8 @@
       "operatingSystem": "iOS 17.0 or later",
       "applicationCategory": "GameApplication",
       "applicationSubCategory": "Puzzle",
+      "author": {"@id": "https://goodwonderworks.com/#organization"},
+      "publisher": {"@id": "https://goodwonderworks.com/#organization"},
       "playMode": "SinglePlayer",
       "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
       "inLanguage": "en",
@@ -225,7 +235,7 @@
   <div class="wrap">
     <div>
       <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="42" height="42">WonderJar</a>
-      <small>© 2026 WonderJar. iPhone is a trademark of Apple Inc.</small>
+      <small>© 2026 <a href="../">Good Wonder Works</a>. iPhone is a trademark of Apple Inc.</small>
     </div>
     <nav aria-label="Footer">
       <a href="how-to-play.html">How to play</a>
