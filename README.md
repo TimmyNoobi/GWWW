@@ -6,6 +6,7 @@ Source for [goodwonderworks.com](https://goodwonderworks.com), a static site hos
 |---|---|
 | `index.html`, `styles.css`, `favicon.svg` | Good Wonder Works home page |
 | `wonderjar/` | WonderJar game pages (see `wonderjar/README.md`) |
+| `robots.txt`, `sitemap.xml`, `llms.txt` | Site-wide files for search engines and AI assistants (must stay at the root) |
 
 ## How it works
 
