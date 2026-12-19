@@ -1,6 +1,6 @@
 # Good Wonder Works
 
-> goodwonderworks.com is the home of WonderJar, a free puzzle game for iPhone.
+> Good Wonder Works is a game studio that makes games about finding things out. goodwonderworks.com is the studio's home: WonderJar, a free puzzle game for iPhone (coming soon to the App Store), and Patchkeeper, a game for PC in development.
 
 ## WonderJar
 
@@ -16,9 +16,23 @@ Key facts:
 - Works offline. Progress syncs through the player's own iCloud; scores can go to Apple Game Center.
 - Privacy: no accounts, no own analytics; progress stays on the device and in the player's iCloud.
 
+## Patchkeeper
+
+Patchkeeper is a game for PC, in development. Every student at the Academy of Worlds is handed a working copy of Earth, with one rule: "Everything in it is alive. Take it home. Look anywhere. Change nothing." The player's copy broke. Whole regions have slipped out of time: some raced ahead into a modern age, and some aren't Earth at all, because other students' worlds bled in. The player drives a restore bot down into the planet and mends it, one beacon at a time.
+
+Key facts:
+- Anywhere on Earth: pick a spot on the world map and the game builds it from real data, with its hills, rivers, plants and animals.
+- A field guide to real wildlife: track down the animals that live there and study each one in the Book.
+- Ride a robot war fox: take on rival robots across open country, then march armies into battle on the strategy map.
+- Take back every patch: rival patches look nothing like home, from alien jungles to towns run by robots.
+- Status: in development for PC. No release date or price announced yet.
+
 ## Pages
 
-- [Good Wonder Works home](https://goodwonderworks.com/)
+- [Good Wonder Works home](https://goodwonderworks.com/): the studio, its games and how to get in touch
+- [Patchkeeper](https://goodwonderworks.com/#patchkeeper): story, features and screenshots
+
+WonderJar:
 
 - [Home](https://goodwonderworks.com/wonderjar/): overview, features, screenshots and FAQ
 - [How to play](https://goodwonderworks.com/wonderjar/how-to-play.html): rules, winning and losing, stars, the first 18 recipes, boosters, modes and tips
