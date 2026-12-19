@@ -3,7 +3,7 @@
 > WonderJar is a free puzzle game for iPhone (iOS 17 or later). Players drop four elements (Water, Fire, Earth and Air) into a jar. When two things bump into each other they react and make something new, such as Steam (Water + Fire), Lava (Fire + Earth) or Lightning (Cloud + Energy). It is a physics drop puzzle with a discovery twist. Status: coming soon to the App Store.
 
 Key facts:
-- Developer: Good Wonder Works (https://goodwonderworks.com/).
+- Developer: Good Wonder Works (https://goodwonderworks.com/). Contact: games@goodwonderworks.com
 - Genre: casual physics drop puzzle with discovery (not a merge-into-bigger-copies game; many pairs make something completely new).
 - Content: 360+ map levels across 46 lands (Cozy Kitchen to Wizard Academy); a Discovery Book of 138 finds; an endless Free Play mode; a Time Wheel of 56 finds that only appear at certain times (the 24 seasons of the year, full moons, night skies, weather and festivals).
 - Level twists: wind, timed Rush levels, conveyor belts, Cursed Skulls (break them with Lightning), and a Boss level at the end of each land.
