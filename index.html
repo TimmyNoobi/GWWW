@@ -1,36 +1,321 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="js-anim">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Good Wonder Works</title>
-  <meta name="description" content="Good Wonder Works — something good is on the way.">
-  <meta name="theme-color" content="#f7f3ec">
-  <meta property="og:title" content="Good Wonder Works">
-  <meta property="og:description" content="Something good is on the way.">
-  <meta property="og:url" content="https://goodwonderworks.com/">
-  <meta property="og:type" content="website">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Good Wonder Works – game studio</title>
+  <meta name="description" content="Good Wonder Works is the game studio behind WonderJar, a cozy physics puzzle for iPhone, and Patchkeeper, a game about mending a broken Earth.">
   <link rel="canonical" href="https://goodwonderworks.com/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#060920">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Good Wonder Works">
+  <meta property="og:title" content="Good Wonder Works – game studio">
+  <meta property="og:description" content="The studio behind WonderJar and Patchkeeper.">
+  <meta property="og:url" content="https://goodwonderworks.com/">
+  <meta property="og:image" content="https://goodwonderworks.com/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    // Only hide the intro pieces when they will be animated; show them anyway if the scripts never arrive.
+    (function (d) {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) d.classList.remove("js-anim");
+      setTimeout(function () { d.classList.remove("js-anim"); }, 3500);
+    })(document.documentElement);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Good Wonder Works",
+    "alternateName": "GWW",
+    "url": "https://goodwonderworks.com/",
+    "logo": "https://goodwonderworks.com/assets/img/gww-mark-512.png"
+  }
+  </script>
 </head>
 <body>
-  <main class="hero">
-    <p class="eyebrow">goodwonderworks.com</p>
-    <h1>Good Wonder Works</h1>
-    <p class="tagline">Something good is on the way.</p>
-    <a class="card" href="wonderjar/">
-      <img src="wonderjar/assets/img/icon-192.png" alt="" width="56" height="56">
-      <span>
-        <strong>WonderJar</strong>
-        <small>A cozy physics puzzle for iPhone</small>
-      </span>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Good Wonder Works home">
+        <img src="assets/img/gww-globe-80.png" alt="" width="40" height="40">
+        <span class="wordmark">Good <em>Wonder</em> Works</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#games">Games</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="stars" data-stars aria-hidden="true"></canvas>
+      <div class="hero-inner" data-hero-inner>
+        <div class="hero-mark" data-intro="mark" data-tilt>
+          <img src="assets/img/gww-mark-top.webp" alt="" width="1180" height="1110" fetchpriority="high">
+          <!-- light beams laid over the five beacons of the studio mark (positions measured from GoodWonderWorks.png) -->
+          <svg class="beams" viewBox="0 0 1180 1110" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="beam" cx="0.5" cy="1" r="1" fx="0.5" fy="1">
+                <stop offset="0" stop-color="#fff4d6" stop-opacity="0.95"/>
+                <stop offset="0.22" stop-color="#ffd27a" stop-opacity="0.5"/>
+                <stop offset="0.5" stop-color="#f6a832" stop-opacity="0.1"/>
+                <stop offset="0.68" stop-color="#f6a832" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="bulb">
+                <stop offset="0" stop-color="#fff4d6" stop-opacity="0.95"/>
+                <stop offset="0.35" stop-color="#ffd27a" stop-opacity="0.4"/>
+                <stop offset="1" stop-color="#f6a832" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <g transform="translate(196 587) rotate(-72.8)"><g data-beacon><ellipse class="cone" cx="0" cy="-150" rx="50" ry="150" fill="url(#beam)"/><circle class="glow" r="48" fill="url(#bulb)"/></g></g>
+            <g transform="translate(325 368) rotate(-38)"><g data-beacon><ellipse class="cone" cx="0" cy="-150" rx="50" ry="150" fill="url(#beam)"/><circle class="glow" r="48" fill="url(#bulb)"/></g></g>
+            <g transform="translate(590 258)"><g data-beacon><ellipse class="cone" cx="0" cy="-150" rx="50" ry="150" fill="url(#beam)"/><circle class="glow" r="48" fill="url(#bulb)"/></g></g>
+            <g transform="translate(855 368) rotate(37.7)"><g data-beacon><ellipse class="cone" cx="0" cy="-150" rx="50" ry="150" fill="url(#beam)"/><circle class="glow" r="48" fill="url(#bulb)"/></g></g>
+            <g transform="translate(984 587) rotate(72.7)"><g data-beacon><ellipse class="cone" cx="0" cy="-150" rx="50" ry="150" fill="url(#beam)"/><circle class="glow" r="48" fill="url(#bulb)"/></g></g>
+          </svg>
+        </div>
+        <h1 id="hero-title" class="wordmark" data-intro="word">
+          <span>Good</span> <span><em>Wonder</em></span> <span>Works</span>
+        </h1>
+        <p class="gww" data-intro="gww" aria-hidden="true">G·W·W</p>
+        <p class="tagline" data-intro="fade">We make games full of wonder: a jar of tiny surprises for your pocket, and a whole Earth that needs mending.</p>
+        <div class="cta-row" data-intro="fade">
+          <a class="btn btn-gold" href="#games">Meet our games <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#studio">About the studio</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#games">Scroll</a>
+    </section>
+
+    <!-- ========== GAMES ========== -->
+    <section id="games" class="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Our games</p>
+          <h2 id="games-title">Two worlds, one kind of <em>wonder</em></h2>
+          <p>One fits in a jar. The other is the size of a planet.</p>
+        </header>
+
+        <!-- WonderJar -->
+        <article class="wj" id="wonderjar" aria-labelledby="wj-title" data-reveal="pop">
+          <div class="wj-text">
+            <div class="wj-title">
+              <img src="wonderjar/assets/img/icon-192.png" alt="" width="76" height="76">
+              <div>
+                <p class="kicker">Puzzle · iPhone</p>
+                <h3 id="wj-title">WonderJar</h3>
+              </div>
+            </div>
+            <p class="lead"><strong>Drop, bump and discover.</strong> Drop Water, Fire, Earth and Air into a jar and watch them react: Water and Fire make Steam, Fire and Earth make Lava, and every new find goes into your Discovery Book.</p>
+            <ul class="wj-facts" data-stagger>
+              <li><b data-count="360" data-suffix="+">360+</b><span>levels</span></li>
+              <li><b data-count="46">46</b><span>lands</span></li>
+              <li><b data-count="138">138</b><span>discoveries</span></li>
+            </ul>
+            <p>Free to play, works offline, and no ads unless you tap to watch one.</p>
+            <div class="wj-actions">
+              <a class="wj-btn" href="wonderjar/">Visit WonderJar <span aria-hidden="true">→</span></a>
+              <span class="wj-soon">Coming soon to the App Store</span>
+            </div>
+          </div>
+
+          <div class="jar" data-jar="wonderjar/assets/img/" data-matter="assets/vendor/matter.min.js">
+            <p class="jar-hint" id="jar-hint">Try it: tap the jar to drop. Two reactions are hiding in here.</p>
+            <canvas tabindex="0" width="400" height="520" aria-describedby="jar-hint"
+              aria-label="A glass jar. Click or tap to drop the chosen element; with the keyboard, use the arrow keys to aim and Enter to drop."></canvas>
+            <div class="jar-picks" role="radiogroup" aria-label="Element to drop">
+              <button type="button" role="radio" aria-checked="true" data-el="water"><img src="wonderjar/assets/img/ball-water.png" alt="" width="26" height="26">Water</button>
+              <button type="button" role="radio" aria-checked="false" data-el="fire"><img src="wonderjar/assets/img/ball-fire.png" alt="" width="26" height="26">Fire</button>
+              <button type="button" role="radio" aria-checked="false" data-el="earth"><img src="wonderjar/assets/img/ball-earth.png" alt="" width="26" height="26">Earth</button>
+              <button type="button" role="radio" aria-checked="false" data-el="air"><img src="wonderjar/assets/img/ball-air.png" alt="" width="26" height="26">Air</button>
+            </div>
+            <div class="jar-tools">
+              <div class="jar-finds" aria-label="Reactions found">
+                <span class="find" data-find="Steam">?????</span>
+                <span class="find" data-find="Lava">????</span>
+              </div>
+              <button type="button" data-jar-shake>Shake</button>
+              <button type="button" data-jar-empty>Empty</button>
+            </div>
+            <p class="jar-status" data-jar-status aria-live="polite"></p>
+          </div>
+        </article>
+
+        <!-- Patchkeeper -->
+        <article class="pk" id="patchkeeper" aria-labelledby="pk-title" data-reveal>
+          <div class="pk-top">
+            <div class="pk-head">
+              <img class="pk-globe" src="assets/img/patchkeeper-globe.webp" alt="" width="900" height="900" loading="lazy" data-spin>
+              <div class="pk-name">
+                <p class="pk-status">In development · PC</p>
+                <h3 id="pk-title"><img src="assets/img/patchkeeper-wordmark.webp" alt="Patchkeeper" width="1400" height="184" loading="lazy"></h3>
+              </div>
+            </div>
+            <div class="pk-body">
+              <div class="pk-story" data-reveal="left">
+                <p class="lead">Every student at the Academy of Worlds is handed a working copy of Earth. <em>“Everything in it is alive. Take it home. Look anywhere. Change nothing.”</em></p>
+                <p class="pk-broke">Yours broke.</p>
+                <p>Whole regions have slipped out of time. Some raced ahead into a modern age, and some aren't Earth at all: other students' worlds bled in. Drive a restore bot down into the planet and mend it, one beacon at a time.</p>
+              </div>
+              <ul class="pk-features" data-stagger>
+                <li><b>Anywhere on Earth.</b> Pick a spot on the world map and the game builds it from real data: its hills, rivers, plants and animals.</li>
+                <li><b>A field guide to real wildlife.</b> Track down the animals that live there and study each one in the Book.</li>
+                <li><b>Ride a robot war fox.</b> Take on rival robots across open country, then march armies into battle on the strategy map.</li>
+                <li><b>Take back every patch.</b> Rival patches look nothing like home, from alien jungles to towns run by robots.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pk-land" aria-hidden="true">
+            <div class="pk-land-inner" data-parallax="6">
+              <img src="assets/img/patchkeeper-landscape.webp" alt="" width="2400" height="439" loading="lazy">
+              <!-- a cross-stitch seam where the rival's ground meets Earth; it sews itself as you scroll -->
+              <svg class="seam" viewBox="0 0 2400 439" data-stitch focusable="false">
+                <path class="seam-ghost" d="M942 22 L978 55 L942 88 L978 121 L942 154 L978 187 L942 220 L978 253 L942 286 L978 319 L942 352 L978 385 L942 418 L978 418 L942 385 L978 352 L942 319 L978 286 L942 253 L978 220 L942 187 L978 154 L942 121 L978 88 L942 55 L978 22"/>
+                <path class="seam-shadow stitch-reveal" d="M942 25 L978 58 L942 91 L978 124 L942 157 L978 190 L942 223 L978 256 L942 289 L978 322 L942 355 L978 388 L942 421 L978 421 L942 388 L978 355 L942 322 L978 289 L942 256 L978 223 L942 190 L978 157 L942 124 L978 91 L942 58 L978 25"/>
+                <path class="seam-thread stitch-reveal" d="M942 22 L978 55 L942 88 L978 121 L942 154 L978 187 L942 220 L978 253 L942 286 L978 319 L942 352 L978 385 L942 418 L978 418 L942 385 L978 352 L942 319 L978 286 L942 253 L978 220 L942 187 L978 154 L942 121 L978 88 L942 55 L978 22"/>
+              </svg>
+            </div>
+            <p class="pk-land-caption">Mend it, one patch at a time.</p>
+          </div>
+
+          <div class="pk-gallery">
+            <div class="pk-gallery-head">
+              <p class="eyebrow">From the game</p>
+              <div class="pk-gallery-nav">
+                <button type="button" data-gallery-prev aria-label="Previous screenshots">←</button>
+                <button type="button" data-gallery-next aria-label="Next screenshots">→</button>
+              </div>
+            </div>
+            <div class="pk-track" data-gallery tabindex="0" role="region" aria-label="Patchkeeper screenshots">
+              <figure>
+                <button type="button" class="shot" data-full="assets/img/pk-room.webp">
+                  <img src="assets/img/pk-room-640.webp" srcset="assets/img/pk-room-640.webp 640w, assets/img/pk-room.webp 1280w" sizes="(max-width: 700px) 82vw, 560px" alt="A round study at sunset, a glowing globe of Earth on a stand in the middle of the room" width="640" height="360" loading="lazy">
+                </button>
+                <figcaption>A student's room at sunset, and a copy of Earth that's about to break.</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot" data-full="assets/img/pk-academy.webp">
+                  <img src="assets/img/pk-academy-640.webp" srcset="assets/img/pk-academy-640.webp 640w, assets/img/pk-academy.webp 1280w" sizes="(max-width: 700px) 82vw, 560px" alt="A domed classroom where alien students sit around an orrery as Earth rises in a beam of light" width="640" height="360" loading="lazy">
+                </button>
+                <figcaption>The Academy of Worlds, where every student gets a working copy of Earth.</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot" data-full="assets/img/pk-fault.webp">
+                  <img src="assets/img/pk-fault-640.webp" srcset="assets/img/pk-fault-640.webp 640w, assets/img/pk-fault.webp 1280w" sizes="(max-width: 700px) 82vw, 560px" alt="The Earth globe checking its beacons, with a screen listing regions as stone age, modern and not Earth" width="640" height="360" loading="lazy">
+                </button>
+                <figcaption>Regions out of time: some ran ahead, and some aren't Earth at all.</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot" data-full="assets/img/pk-bot.webp">
+                  <img src="assets/img/pk-bot-640.webp" srcset="assets/img/pk-bot-640.webp 640w, assets/img/pk-bot.webp 1280w" sizes="(max-width: 700px) 82vw, 560px" alt="A small white restore bot forming on the globe's stand, with beacons lit across the planet behind it" width="640" height="360" loading="lazy">
+                </button>
+                <figcaption>Your restore bot takes shape, ready to drop into the planet.</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot" data-full="assets/img/pk-book.webp">
+                  <img src="assets/img/pk-book-640.webp" srcset="assets/img/pk-book-640.webp 640w, assets/img/pk-book.webp 1280w" sizes="(max-width: 700px) 82vw, 560px" alt="The field guide open on the Aardwolf, with a 3D model of the animal beside a list of species" width="640" height="360" loading="lazy">
+                </button>
+                <figcaption>The Book: a field guide to every animal you find.</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot" data-full="assets/img/pk-bastion.webp">
+                  <img src="assets/img/pk-bastion-640.webp" srcset="assets/img/pk-bastion-640.webp 640w, assets/img/pk-bastion.webp 1280w" sizes="(max-width: 700px) 82vw, 560px" alt="A long grey battleship with blue engines crossing a starfield" width="640" height="360" loading="lazy">
+                </button>
+                <figcaption>Rival fleets hold parts of the copy, like the Bastion battleship.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <dialog class="lightbox" data-lightbox aria-label="Screenshot">
+          <img alt="" width="1280" height="720">
+          <form method="dialog"><button class="lightbox-close" aria-label="Close">×</button></form>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- ========== STUDIO ========== -->
+    <section id="studio" class="studio" aria-labelledby="studio-title">
+      <div class="wrap">
+        <div class="studio-grid">
+          <img class="studio-mark" src="assets/img/gww-mark.webp" alt="The Good Wonder Works mark: the Earth with beacons of light shining from its rim" width="920" height="609" loading="lazy" data-reveal="left">
+          <div data-reveal="right">
+            <p class="eyebrow">The studio</p>
+            <h2 id="studio-title">Made for the moment you go <em>“whoa”</em></h2>
+            <p class="lead">Good Wonder Works makes games about finding things out.</p>
+            <p>Our games are as different as a jar on your phone and a whole planet on your desk, but they start from the same place: the moment something surprising happens, and you can't wait to see what comes next.</p>
+          </div>
+        </div>
+
+        <div class="values" data-stagger>
+          <div class="value">
+            <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="M30 30l10 10"/><path d="M21 15v12M15 21h12"/></svg>
+            <h3>Discovery first</h3>
+            <p>A new reaction in a jar, a new creature in a valley you have never visited: our games reward curiosity.</p>
+          </div>
+          <div class="value">
+            <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 41s-15-8.6-15-20a8.5 8.5 0 0 1 15-5.4A8.5 8.5 0 0 1 39 21c0 11.4-15 20-15 20z"/></svg>
+            <h3>Respect for players</h3>
+            <p>WonderJar is free, works offline and never shows an ad you didn't ask for. You should come back because you want to.</p>
+          </div>
+          <div class="value">
+            <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M8 24h32M24 8c5 5 5 27 0 32M24 8c-5 5-5 27 0 32"/></svg>
+            <h3>Real worlds, made by hand</h3>
+            <p>Patchkeeper builds real places from open data about the Earth, then fills them with plants, animals and robots we make ourselves.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-card" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Say <em>hello</em></h2>
+          <p>Playing WonderJar and need a hand? Our support page has answers and a way to reach us.</p>
+          <div class="contact-options">
+            <a class="btn btn-gold" href="wonderjar/support.html">WonderJar support <span class="arrow" aria-hidden="true">→</span></a>
+            <!-- TODO: add a press & business email once email forwarding is set up for goodwonderworks.com -->
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>
-    <p>&copy; <span id="year">2026</span> Good Wonder Works</p>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <img src="assets/img/gww-globe-80.png" alt="" width="32" height="32">
+        <span class="wordmark">Good <em>Wonder</em> Works</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="wonderjar/">WonderJar</a>
+        <a href="#patchkeeper">Patchkeeper</a>
+        <a href="wonderjar/support.html">Support</a>
+        <a href="wonderjar/privacy.html">WonderJar privacy</a>
+      </nav>
+      <p>© <span data-year>2026</span> Good Wonder Works</p>
+    </div>
   </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/jar.js" defer></script>
 </body>
 </html>
