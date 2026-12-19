@@ -2,7 +2,7 @@
 
 Static site for the WonderJar iPhone game, served by GitHub Pages from this repository's `main` branch.
 
-Live: https://ffflora.cat/wonderjar-site/
+Live: https://ffflora.github.io/wonderjar-site/
 
 | Page | What it is |
 |---|---|

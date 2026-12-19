@@ -19,4 +19,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://ffflora.cat/wonderjar-site/sitemap.xml
+Sitemap: https://ffflora.github.io/wonderjar-site/sitemap.xml

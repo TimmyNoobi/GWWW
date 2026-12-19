@@ -14,7 +14,7 @@ Key facts:
 
 ## Pages
 
-- [Home](https://ffflora.cat/wonderjar-site/): overview, features, screenshots and FAQ
-- [How to play](https://ffflora.cat/wonderjar-site/how-to-play.html): rules, winning and losing, stars, the first 18 recipes, boosters, modes and tips
-- [Support](https://ffflora.cat/wonderjar-site/support.html): progress, moving to a new iPhone, restoring purchases, ads, reminders, contact
-- [Privacy Policy](https://ffflora.cat/wonderjar-site/privacy.html): what data the game uses and why
+- [Home](https://ffflora.github.io/wonderjar-site/): overview, features, screenshots and FAQ
+- [How to play](https://ffflora.github.io/wonderjar-site/how-to-play.html): rules, winning and losing, stars, the first 18 recipes, boosters, modes and tips
+- [Support](https://ffflora.github.io/wonderjar-site/support.html): progress, moving to a new iPhone, restoring purchases, ads, reminders, contact
+- [Privacy Policy](https://ffflora.github.io/wonderjar-site/privacy.html): what data the game uses and why
