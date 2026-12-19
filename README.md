@@ -14,6 +14,7 @@ Plain HTML, CSS and JavaScript with no build step: every push to `main` is live 
 | `assets/fonts/` | Fraunces and Figtree, the studio mark's fonts (SIL Open Font License) |
 | `assets/img/` | Web-sized brand art and Patchkeeper screenshots (made from the GW3D brand files) |
 | `wonderjar/` | WonderJar game pages (see `wonderjar/README.md`) |
+| `robots.txt`, `sitemap.xml`, `llms.txt` | Site-wide files for search engines and AI assistants (must stay at the root) |
 | `CNAME` | Tells GitHub Pages the custom domain. Don't delete it. |
 | `.nojekyll` | Serve the files as they are, with no Jekyll step |
 

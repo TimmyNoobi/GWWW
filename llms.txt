@@ -1,0 +1,26 @@
+# Good Wonder Works
+
+> goodwonderworks.com is the home of WonderJar, a free puzzle game for iPhone.
+
+## WonderJar
+
+WonderJar is a free puzzle game for iPhone (iOS 17 or later). Players drop four elements (Water, Fire, Earth and Air) into a jar. When two things bump into each other they react and make something new, such as Steam (Water + Fire), Lava (Fire + Earth) or Lightning (Cloud + Energy). It is a physics drop puzzle with a discovery twist. Status: coming soon to the App Store.
+
+Key facts:
+- Genre: casual physics drop puzzle with discovery (not a merge-into-bigger-copies game; many pairs make something completely new).
+- Content: 360+ map levels across 46 lands (Cozy Kitchen to Wizard Academy); a Discovery Book of 138 finds; an endless Free Play mode; a Time Wheel of 56 finds that only appear at certain times (the 24 seasons of the year, full moons, night skies, weather and festivals).
+- Level twists: wind, timed Rush levels, conveyor belts, Cursed Skulls (break them with Lightning), and a Boss level at the end of each land.
+- Stars: 3 stars for winning with at least 35% of drops left, 2 stars for at least 15%, 1 star for any win.
+- Boosters: Big Swirl, Vanish Wand, Element Pick, Thunder Charm, Crystal Ball, Bonus Ticket.
+- Price: free to download; all map levels free. Video ads play only when the player taps to watch one for a reward. One optional purchase: Four Seasons Garden (US$4.99), 32 extra lands and 256 levels.
+- Works offline. Progress syncs through the player's own iCloud; scores can go to Apple Game Center.
+- Privacy: no accounts, no own analytics; progress stays on the device and in the player's iCloud.
+
+## Pages
+
+- [Good Wonder Works home](https://goodwonderworks.com/)
+
+- [Home](https://goodwonderworks.com/wonderjar/): overview, features, screenshots and FAQ
+- [How to play](https://goodwonderworks.com/wonderjar/how-to-play.html): rules, winning and losing, stars, the first 18 recipes, boosters, modes and tips
+- [Support](https://goodwonderworks.com/wonderjar/support.html): progress, moving to a new iPhone, restoring purchases, ads, reminders, contact
+- [Privacy Policy](https://goodwonderworks.com/wonderjar/privacy.html): what data the game uses and why
