@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<title>You’re invited to WonderJar</title>
+<meta name="description" content="A friend invited you to WonderJar for iPhone. Join with their invite and start with 100 coins and a Big Swirl.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff7f86">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WonderJar">
+<meta property="og:title" content="You’re invited to WonderJar!">
+<meta property="og:description" content="Join with this invite and start with a gift: 100 coins and a Big Swirl.">
+<meta property="og:image" content="https://goodwonderworks.com/wonderjar/assets/img/og.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.inv{max-width:560px;margin:0 auto;padding:36px 22px 70px;text-align:center}
+.inv .cat{width:150px;height:auto;margin:0 auto 10px}
+.inv h1{font-size:clamp(34px,8vw,50px)}
+.inv .steps{grid-template-columns:1fr;text-align:left;margin-top:30px;gap:30px}
+.inv .step h2{font-size:25px;margin-bottom:6px}.inv .step .btn{margin-top:14px}
+.inv .code{font-family:"Lilita One";font-size:34px;letter-spacing:5px;color:var(--purple);display:inline-block;-webkit-user-select:all;user-select:all}
+.inv .note{font-size:15px;color:var(--ink-soft);margin:12px 0 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="42" height="42"><span>WonderJar</span></a>
+    <nav aria-label="Main">
+      <a href="./#how">How it works</a>
+      <a href="how-to-play.html">Guide</a>
+      <a href="./#faq">FAQ</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="inv">
+  <img class="cat" src="assets/img/lucky-cat.svg" alt="A calico cat waving hello" width="150" height="145">
+  <h1>A friend invited you!</h1>
+  <p class="lead">Drop elements into a jar and see what they make. Join with this invite and start with <strong>100 coins</strong> and a <strong>Big Swirl</strong>.</p>
+  <div class="steps">
+    <div class="step">
+      <h2>Get the game</h2>
+      <p>WonderJar is for iPhone. It’s in early access, so Apple’s free TestFlight app opens first.</p>
+      <a class="btn" id="get" href="https://testflight.apple.com/join/kPJPrcVZ">Get WonderJar</a>
+    </div>
+    <div class="step" id="gift">
+      <h2>Come back here for your gift</h2>
+      <p id="has">Once the game is on your iPhone, tap this button. One gift per Apple Account.</p>
+      <a class="btn ghost" id="open" href="wonderjar://">Open my gift 🎁</a>
+      <p class="note" id="type">Or type the code in the game, under ⚙️ Settings → Invite friends:<br><span class="code" id="code"></span></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="42" height="42">WonderJar</a>
+      <small>© 2026 <a href="../">Good Wonder Works</a>. iPhone is a trademark of Apple Inc.</small>
+    </div>
+    <nav aria-label="Footer">
+      <a href="how-to-play.html">How to play</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+<script>
+// The code comes with the link (?c=ABC234). It is only shown and handed to the game on this phone.
+(function(){
+  var c=(new URLSearchParams(location.search).get('c')||'').toUpperCase(),$=function(i){return document.getElementById(i)};
+  if(/^[A-HJKMNP-Z2-9]{6}$/.test(c)){$('code').textContent=c;$('open').href='wonderjar://invite/'+c}
+  else{$('open').hidden=true;$('open').style.display='none';$('type').hidden=true;$('has').textContent='This link has no invite code. Ask your friend to send it again, or type their code in the game under ⚙️ Settings → Invite friends.'}
+})();
+</script>
+</body>
+</html>
